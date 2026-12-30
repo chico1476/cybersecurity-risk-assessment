@@ -1,77 +1,159 @@
+
 # Cybersecurity Risk Assessment | NIST SP 800-30
+
+**Author:** Xavier Chico  
+**Project:** RioValley Financial Services  
+**Project Type:** Independent GRC Portfolio Project
 
 ## Project Overview
 
-A simulated cybersecurity risk assessment for RioValley Financial Services, a fictional financial services organization.
+This project demonstrates a comprehensive cybersecurity risk assessment for RioValley Financial Services, a simulated financial services organization.
 
-This independent portfolio project demonstrates practical governance, risk, and compliance (GRC) skills through risk identification, security control evaluation, compliance mapping, remediation planning, and executive reporting.
+The assessment applies principles from NIST SP 800-30 Rev. 1 and NIST Cybersecurity Framework (CSF) 2.0 to identify cybersecurity risks, evaluate security controls, prioritize remediation efforts, and communicate findings to executive leadership.
 
-## Assessment Results
+## Project Objectives
 
-| Metric | Result |
-|---|---|
-| IT Assets Documented | 12 |
-| Cybersecurity Risks Identified | 10 |
-| Critical Risks | 5 |
-| High Risks | 4 |
-| Moderate Risks | 1 |
-| Security Controls Evaluated | 10 |
-| Current Aggregate Risk Score | 172 |
-| Projected Residual Risk Score | 58 |
-| Projected Aggregate Score Reduction | 66.3% |
+- Identify and classify critical information technology assets.
+- Identify cybersecurity threats and vulnerabilities.
+- Assess risk likelihood and business impact.
+- Develop and maintain a cybersecurity risk register.
+- Evaluate security control effectiveness.
+- Identify security control gaps and evidence requirements.
+- Develop risk treatment and remediation recommendations.
+- Estimate residual risk following proposed mitigation.
+- Communicate cybersecurity risk through executive reporting.
+
+## Frameworks and Security Principles
+
+- NIST SP 800-30 Rev. 1
+- NIST Cybersecurity Framework (CSF) 2.0
+- Confidentiality, Integrity, and Availability (CIA Triad)
+- Identity and Access Management (IAM)
+- Role-Based Access Control (RBAC)
+- Principle of Least Privilege
+- Defense in Depth
+- Risk-Based Decision Making
 
 ## Project Deliverables
 
 | Document | Description |
 |---|---|
-| [01 - Organizational Profile](01-organization-profile.md) | Organizational environment, assessment scope, and methodology |
-| [02 - IT Asset Inventory](02-it-asset-inventory.md) | Asset ownership, data classification, and business criticality |
-| [03 - Cybersecurity Risk Register](03-cybersecurity-risk-register.md) | Threats, vulnerabilities, likelihood, impact, and risk prioritization |
-| [04 - Security Control Assessment](04-security-control-assessment.md) | NIST CSF 2.0 mapping, control gaps, and audit evidence requirements |
-| [05 - Risk Treatment and Remediation](05-risk-treatment-and-remediation-plan.md) | Corrective actions, ownership, timelines, and projected residual risks |
-| [06 - Executive Summary](06-executive-summary.md) | Business impact, assessment findings, and leadership recommendations |
+| [01 - Organizational Profile](./01-organization-profile.md) | Organizational background, business environment, and assessment scope |
+| [02 - IT Asset Inventory](./02-it-asset-inventory.md) | Information assets, ownership, classification, and criticality |
+| [03 - Cybersecurity Risk Register](./03-cybersecurity-risk-register.md) | Threats, vulnerabilities, risk ratings, and mitigation recommendations |
+| [04 - Security Control Assessment](./04-security-control-assessment.md) | Control effectiveness, NIST CSF mapping, and evidence requirements |
+| [05 - Risk Treatment and Remediation Plan](./05-risk-treatment-and-remediation-plan.md) | Corrective actions, risk ownership, remediation priorities, and projected residual risk |
+| [06 - Executive Summary](./06-executive-summary.md) | Management-level findings and strategic recommendations |
 
-## Frameworks and Methodologies
+## Interactive GRC Workbook
 
-- NIST SP 800-30 Rev. 1
-- NIST Cybersecurity Framework 2.0
-- Confidentiality, Integrity, and Availability
-- Risk-Based Decision-Making
-- Likelihood and Impact Risk Matrix
+[View and Download the Cybersecurity Risk Assessment Workbook](./RioValley_Cybersecurity_Risk_Assessment.xlsx)
 
-## Skills Demonstrated
+The Microsoft Excel workbook provides an interactive risk management and executive reporting solution.
+
+### Workbook Components
+
+1. **Risk Register** - Automated risk scoring, classification, mitigation recommendations, and projected residual risk.
+2. **Risk Matrix** - Color-coded 5 × 5 likelihood and impact matrix.
+3. **Control Assessment** - Security control evaluation, framework mapping, evidence requirements, and validation methods.
+4. **Remediation Tracker** - Corrective actions, responsible teams, deadlines, completion dates, and validation status.
+5. **Executive Dashboard** - Automated performance indicators and cybersecurity risk visualizations.
+
+## Risk Assessment Methodology
+
+Risk scores are calculated using a semi-quantitative scoring model:
+
+**Risk Score = Likelihood × Impact**
+
+Likelihood and impact are each evaluated on a scale of 1 to 5.
+
+| Risk Classification | Score Range |
+|---|---:|
+| Critical | 20–25 |
+| High | 12–19 |
+| Moderate | 5–11 |
+| Low | 1–4 |
+
+These scoring thresholds are defined for this simulated assessment and are informed by NIST risk assessment guidance.
+
+## Key Assessment Findings
+
+| Performance Indicator | Result |
+|---|---:|
+| Total Identified Risks | 10 |
+| Critical Risks | 5 |
+| High Risks | 4 |
+| Moderate Risks | 1 |
+| Security Controls Assessed | 10 |
+| Corrective Actions Documented | 10 |
+| Current Aggregate Risk Score | 172 |
+| Projected Residual Risk Score | 58 |
+| Projected Risk Score Reduction | 66.28% |
+
+### Current vs. Projected Risk Distribution
+
+| Risk Rating | Current | Projected Residual |
+|---|---:|---:|
+| Critical | 5 | 0 |
+| High | 4 | 0 |
+| Moderate | 1 | 7 |
+| Low | 0 | 3 |
+
+The proposed corrective actions are projected to reduce the aggregate risk score by 66.28%, subject to successful implementation, validation, and reassessment.
+
+## Key Security Recommendations
+
+- Expand multi-factor authentication enforcement.
+- Implement role-based access controls and periodic access reviews.
+- Strengthen vulnerability and patch management.
+- Improve endpoint detection and response capabilities.
+- Establish recurring security awareness training.
+- Review cloud security configurations.
+- Conduct backup restoration testing.
+- Implement third-party vendor security assessments.
+- Restrict privileged access.
+- Strengthen network and mobile device security.
+
+## Competencies Demonstrated
+
+### Governance, Risk, and Compliance
 
 - Cybersecurity Risk Assessment
-- Governance, Risk, and Compliance
+- Risk Identification and Classification
+- Risk Register Development
 - Security Control Evaluation
-- Gap Analysis
-- Audit Evidence Planning
-- Identity and Access Management
-- Third-Party Risk Management
-- Remediation Tracking
-- Residual Risk Analysis
-- Executive Reporting
+- Compliance Gap Analysis
+- Security Framework Mapping
+- Audit Evidence Requirements
+- Risk Treatment and Remediation Planning
+- Residual Risk Estimation
+- Third-Party Risk Management Fundamentals
+- Executive Risk Reporting
+
+### Technical and Analytical Skills
+
+- Microsoft Excel
+- Automated Risk Scoring
+- Conditional Formatting
+- Structured Tables and Formulas
+- Key Performance Indicator Development
+- Dashboard Development
+- Data Visualization
 - Technical Documentation
 
 ## References
 
-- [NIST SP 800-30 Rev. 1](https://doi.org/10.6028/NIST.SP.800-30r1)
-- [NIST Cybersecurity Framework 2.0](https://doi.org/10.6028/NIST.CSWP.29)
+- [NIST SP 800-30 Rev. 1 - Guide for Conducting Risk Assessments](https://csrc.nist.gov/pubs/sp/800/30/r1/final)
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 
-## Project Status
+## About the Author
 
-Completed - Simulated Risk Assessment and Remediation Planning
+Xavier Chico holds a Master's degree in Information Technology specializing in Cybersecurity and a Bachelor's degree in Computer Information and Technologies. He is CompTIA Security+ certified and brings over 20 years of professional technical experience.
+
+His professional interests include cybersecurity governance, risk management, regulatory compliance, security control assessment, and information security.
 
 ## Disclaimer
 
-This independent educational portfolio project uses a fictional organization and simulated information. No live production systems were assessed. No actual security controls were tested or implemented. Projected risk reductions have not been operationally validated.
+This project was developed independently for educational and professional portfolio purposes. RioValley Financial Services is a simulated organization. All organizational information, assets, risk findings, and remediation activities are fictional.
 
-## Author
-
-Xavier Chico
-
-Master of Science in Information Technology - Cybersecurity
-
-CompTIA Security+ Certified
-
-[LinkedIn](https://www.linkedin.com/in/xavier-chico-8037962b7/)
+Projected risk reductions are estimates based on proposed security controls and do not represent verified remediation results or an actual organizational audit.
